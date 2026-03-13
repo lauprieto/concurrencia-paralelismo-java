@@ -12,4 +12,4 @@ Puede ocurrir que los hilos modifiquen el recurso al mismo tiempo, causando erro
 Es un problema que ocurre cuando dos o más hilos acceden y modifican un mismo recurso al mismo tiempo, generando resultados inesperados.
 
 ### 4. ¿Por qué es importante sincronizar el acceso a recursos compartidos?
-Porque la sincronización evita errores y asegura que solo un hilo use el recurso a la vez, manteniendo los datos correctos."# taller-concurrencia-paralelismo-java"  
+Porque la sincronización evita errores y asegura que solo un hilo use el recurso a la vez, manteniendo los datos correctos.  
